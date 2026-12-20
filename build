@@ -1,0 +1,14 @@
+
+> stayhealthy@0.0.0 build
+> vite build
+
+vite v8.4.4 building client environment for production...
+transforming...
+✓ 39 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                   1.11 kB │ gzip:  0.51 kB
+dist/assets/index-d8-pQ93t.css    3.37 kB │ gzip:  1.20 kB
+dist/assets/index-xhlZBFAE.js   271.22 kB │ gzip: 85.09 kB
+
+✓ built in 125ms
