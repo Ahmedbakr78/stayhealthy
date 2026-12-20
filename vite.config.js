@@ -2,8 +2,8 @@ import react from '@vitejs/plugin-react'
 import { defineConfig } from 'vite'
 
 // https://vite.dev/config/
-export default defineConfig({
+export default defineConfig(({ command }) => ({
   plugins: [react()],
-  // Relative base so the build works on GitHub Pages (project subpath) and locally.
-  base: '/stayhealthy/',
-})
+  // The GitHub Pages build lives under /stayhealthy/; local dev stays at /.
+  base: command === 'build' ? '/stayhealthy/' : '/',
+}))
