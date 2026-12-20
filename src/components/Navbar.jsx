@@ -15,7 +15,7 @@ export default function Navbar() {
     <header className="navbar">
       <Link to="/" className="brand">🏥 StayHealthy</Link>
       <nav aria-label="Main navigation">
-        <Link to="/appointments">Appointment</Link>
+        <Link to="/appointments">Appointments</Link>
         {!user && <Link to="/login">Login</Link>}
         {!user && <Link to="/signup">Sign Up</Link>}
         {user && <Link to="/profile">Profile</Link>}
